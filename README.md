@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Simbarashe 👋</h1>
-<h3 align="center">I turn messy data into things people can actually use — dashboards, models, and apps that explain themselves.</h3>
+<h3 align="center">I turn messy data into things people can actually use which includes dashboards, models, and apps that explain themselves.</h3>
  
 <p align="center">
   🎓 BSc (Hons) Applied Statistics, Midlands State University<br>
@@ -49,8 +49,7 @@ A customer churn analysis on telco data — working through the same discipline:
  
 ### 📫 Find me
  
-<!-- Swap these placeholders for your real links -->
-[LinkedIn](#) · [Email](#) · [Portfolio](#)
+[Email]simbarashemupazviribwo2001@gmail.com · [Portfolio]https://github.com/simbarashemupazviribwo2001
  
 <p align="center"><i>Always happy to talk data, models, or why a simpler approach often wins.</i></p>
  
