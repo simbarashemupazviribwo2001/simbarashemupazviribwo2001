@@ -10,7 +10,7 @@
  
 ### What I'm into
  
-I like projects that don't stop at a notebook. My usual loop is: pull data from a database, actually understand it before modelling it, compare a few honest approaches instead of assuming the fanciest one wins, and then ship something — a dashboard, an app, anything a non-technical person could open and get value from.
+I like projects that don't stop at a notebook. My usual loop is: pull data from a database, actually understand it before modelling it, compare a few honest approaches instead of assuming the fanciest one wins, and then ship something to a dashboard, an app, anything a non-technical person could open and get value from.
  
 Right now that means a lot of time in:
 - **SQL** for getting data out of somewhere it's been sitting
@@ -32,7 +32,7 @@ MySQL → EDA → six models compared honestly → feature selection → Power B
  
 ### 🧪 Currently building
  
-A customer churn analysis on telco data — working through the same discipline: clean pipeline first, interpretable model second, something shippable third. More soon.
+A customer churn analysis on telco data , working through the same discipline: clean pipeline first, interpretable model second, something shippable third. More soon.
  
 ---
  
