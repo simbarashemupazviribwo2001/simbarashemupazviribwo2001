@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Simbarashe 👋</h1>
+<h1 align="center">Hi, I'm Simbarashe </h1>
 <h3 align="center">I turn messy data into things people can actually use, which include dashboards, models, and apps that explain themselves.</h3>
  
 <p align="center">
